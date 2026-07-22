@@ -1,0 +1,14 @@
+This project implements an end-to-end business analytics pipeline to evaluate retail sales performance using Excel, MySQL, and Power BI. The objective is to transform raw transactional order data into actionable business intelligence by integrating data cleaning, SQL-based business analytics, and interactive dashboard development. The workflow begins with data cleaning and feature engineering in Excel, where the raw Superstore order data is structured into a proper table, formatted, and enriched with calculated fields such as return status, order year/month, shipping duration, and profit margin. This cleaned dataset is then loaded into MySQL, where business-oriented SQL queries are written to answer real operational questions — from overall performance snapshots to shipping efficiency, top customers, monthly sales trends, regional profitability, return rates, and the impact of discounting on profit. Aggregations, filtering, grouping, joins, and subqueries are used throughout to generate insights that support decision-making. The processed dataset is then visualized in Power BI through a 3-page interactive dashboard — Sales, Profit, and Customer Demographics — featuring KPI cards, year and category slicers, drill-through pages, trend lines comparing current year vs. last year performance, and breakdowns by category, segment, region, ship mode, and top customers. The dashboard enables stakeholders to monitor sales and profit trends, identify high-value customers and products, and evaluate returns and discount impact at a glance.
+
+⭐ Technical Highlights:
+
+🔹 Cleaned and structured raw retail order data in Excel, adding formula-driven fields (return flag, order year/month, shipping days, profit margin %) without hardcoding any values.
+🔹 Solved 10 business problems in MySQL: 5 foundational queries and 5 moderately advanced queries using joins, subqueries, and conditional aggregation.
+🔹 Designed a normalized MySQL schema (orders, returns, people) with indexes on key lookup columns for query performance.
+🔹 Built a 3-page interactive Power BI dashboard with KPI cards, slicers (Year, Category, Ship Mode), drill-through navigation, and CY vs. LY trend comparisons.
+🔹 Analyzed sales and profit performance across categories, regions, customer segments, shipping modes, and individual customers.
+🔹 Investigated return rates by category and the relationship between discount levels and profitability to support pricing and inventory decisions.
+
+<img width="2880" height="1638" alt="Sales Data" src="https://github.com/user-attachments/assets/67027ad5-864a-4860-9819-2011e7fcd46f" />
+<img width="2880" height="1636" alt="Profit Data" src="https://github.com/user-attachments/assets/41681b96-872e-4ded-8fd8-69871dd526a7" />
+<img width="2880" height="1636" alt="Customer Report Data" src="https://github.com/user-attachments/assets/daa06dcf-8526-475a-8a4b-f4e77c0bb162" />
